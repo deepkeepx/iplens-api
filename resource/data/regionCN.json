@@ -1,0 +1,2952 @@
+[{
+		"level": "province",
+		"name": "北京市",
+		"code": "110000",
+		"postal_code": "100000",
+		"children": [{
+				"level": "city",
+				"name": "市辖区",
+				"code": "110100",
+				"postal_code": "",
+				"children": [{
+						"level": "district",
+						"name": "东城区",
+						"code": "110101",
+						"postal_code": "100010"
+					},
+					{
+						"level": "district",
+						"name": "西城区",
+						"code": "110102",
+						"postal_code": "100032"
+					},
+					{
+						"level": "district",
+						"name": "崇文区",
+						"code": "110103",
+						"postal_code": "100061"
+					},
+					{
+						"level": "district",
+						"name": "宣武区",
+						"code": "110104",
+						"postal_code": "100053"
+					},
+					{
+						"level": "district",
+						"name": "朝阳区",
+						"code": "110105",
+						"postal_code": "100020"
+					},
+					{
+						"level": "district",
+						"name": "丰台区",
+						"code": "110106",
+						"postal_code": "100071"
+					},
+					{
+						"level": "district",
+						"name": "石景山区",
+						"code": "110107",
+						"postal_code": "100043"
+					},
+					{
+						"level": "district",
+						"name": "海淀区",
+						"code": "110108",
+						"postal_code": "100080"
+					},
+					{
+						"level": "district",
+						"name": "门头沟区",
+						"code": "110109",
+						"postal_code": "102300"
+					},
+					{
+						"level": "district",
+						"name": "房山区",
+						"code": "110111",
+						"postal_code": "102400"
+					},
+					{
+						"level": "district",
+						"name": "通州区",
+						"code": "110112",
+						"postal_code": "101100"
+					},
+					{
+						"level": "district",
+						"name": "顺义区",
+						"code": "110113",
+						"postal_code": "101300"
+					},
+					{
+						"level": "district",
+						"name": "昌平区",
+						"code": "110114",
+						"postal_code": "102200"
+					},
+					{
+						"level": "district",
+						"name": "大兴区",
+						"code": "110115",
+						"postal_code": "102600"
+					},
+					{
+						"level": "district",
+						"name": "怀柔区",
+						"code": "110116",
+						"postal_code": "101400"
+					},
+					{
+						"level": "district",
+						"name": "平谷区",
+						"code": "110117",
+						"postal_code": "101200"
+					}
+				]
+			},
+			{
+				"level": "city",
+				"name": "县",
+				"code": "110200",
+				"postal_code": "",
+				"children": [{
+						"level": "district",
+						"name": "密云县",
+						"code": "110228",
+						"postal_code": "101500"
+					},
+					{
+						"level": "district",
+						"name": "延庆县",
+						"code": "110229",
+						"postal_code": "102100"
+					}
+				]
+			}
+		]
+	},
+	{
+		"level": "province",
+		"name": "天津市",
+		"code": "120000",
+		"postal_code": "300000",
+		"children": [{
+				"level": "city",
+				"name": "市辖区",
+				"code": "120100",
+				"postal_code": "",
+				"children": [{
+						"level": "district",
+						"name": "和平区",
+						"code": "120101",
+						"postal_code": "300041"
+					},
+					{
+						"level": "district",
+						"name": "河东区",
+						"code": "120102",
+						"postal_code": "300171"
+					},
+					{
+						"level": "district",
+						"name": "河西区",
+						"code": "120103",
+						"postal_code": "300202"
+					},
+					{
+						"level": "district",
+						"name": "南开区",
+						"code": "120104",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "河北区",
+						"code": "120105",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "红桥区",
+						"code": "120106",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "塘沽区",
+						"code": "120107",
+						"postal_code": "300450"
+					},
+					{
+						"level": "district",
+						"name": "汉沽区",
+						"code": "120108",
+						"postal_code": "300480"
+					},
+					{
+						"level": "district",
+						"name": "大港区",
+						"code": "120109",
+						"postal_code": "300270"
+					},
+					{
+						"level": "district",
+						"name": "东丽区",
+						"code": "120110",
+						"postal_code": "300300"
+					},
+					{
+						"level": "district",
+						"name": "西青区",
+						"code": "120111",
+						"postal_code": "300380"
+					},
+					{
+						"level": "district",
+						"name": "津南区",
+						"code": "120112",
+						"postal_code": "300350"
+					},
+					{
+						"level": "district",
+						"name": "北辰区",
+						"code": "120113",
+						"postal_code": "300400"
+					},
+					{
+						"level": "district",
+						"name": "武清区",
+						"code": "120114",
+						"postal_code": "301700"
+					},
+					{
+						"level": "district",
+						"name": "宝坻区",
+						"code": "120115",
+						"postal_code": "301800"
+					}
+				]
+			},
+			{
+				"level": "city",
+				"name": "县",
+				"code": "120200",
+				"postal_code": "",
+				"children": [{
+						"level": "district",
+						"name": "宁河县",
+						"code": "120221",
+						"postal_code": "301500"
+					},
+					{
+						"level": "district",
+						"name": "静海县",
+						"code": "120223",
+						"postal_code": "301600"
+					},
+					{
+						"level": "district",
+						"name": "蓟县",
+						"code": "120225",
+						"postal_code": "301900"
+					}
+				]
+			}
+		]
+	},
+	{
+		"level": "province",
+		"name": "河北省",
+		"code": "130000",
+		"postal_code": "050000",
+		"children": [{
+				"level": "city",
+				"name": "石家庄市",
+				"code": "130100",
+				"postal_code": "050000",
+				"children": [{
+						"level": "district",
+						"name": "市辖区",
+						"code": "130101",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "长安区",
+						"code": "130102",
+						"postal_code": "050000"
+					},
+					{
+						"level": "district",
+						"name": "桥东区",
+						"code": "130103",
+						"postal_code": "050000"
+					},
+					{
+						"level": "district",
+						"name": "桥西区",
+						"code": "130104",
+						"postal_code": "050000"
+					},
+					{
+						"level": "district",
+						"name": "新华区",
+						"code": "130105",
+						"postal_code": "050000"
+					},
+					{
+						"level": "district",
+						"name": "井陉矿区",
+						"code": "130107",
+						"postal_code": "050100"
+					},
+					{
+						"level": "district",
+						"name": "裕华区",
+						"code": "130108",
+						"postal_code": "050000"
+					},
+					{
+						"level": "district",
+						"name": "井陉县",
+						"code": "130121",
+						"postal_code": "050300"
+					},
+					{
+						"level": "district",
+						"name": "正定县",
+						"code": "130123",
+						"postal_code": "050800"
+					},
+					{
+						"level": "district",
+						"name": "栾城县",
+						"code": "130124",
+						"postal_code": "051430"
+					},
+					{
+						"level": "district",
+						"name": "行唐县",
+						"code": "130125",
+						"postal_code": "050600"
+					},
+					{
+						"level": "district",
+						"name": "灵寿县",
+						"code": "130126",
+						"postal_code": "050500"
+					},
+					{
+						"level": "district",
+						"name": "高邑县",
+						"code": "130127",
+						"postal_code": "050330"
+					},
+					{
+						"level": "district",
+						"name": "深泽县",
+						"code": "130128",
+						"postal_code": "052560"
+					},
+					{
+						"level": "district",
+						"name": "赞皇县",
+						"code": "130129",
+						"postal_code": "051230"
+					},
+					{
+						"level": "district",
+						"name": "无极县",
+						"code": "130130",
+						"postal_code": "052460"
+					},
+					{
+						"level": "district",
+						"name": "平山县",
+						"code": "130131",
+						"postal_code": "050400"
+					},
+					{
+						"level": "district",
+						"name": "元氏县",
+						"code": "130132",
+						"postal_code": "051130"
+					},
+					{
+						"level": "district",
+						"name": "赵县",
+						"code": "130133",
+						"postal_code": "051530"
+					},
+					{
+						"level": "district",
+						"name": "辛集市",
+						"code": "130181",
+						"postal_code": "052360"
+					},
+					{
+						"level": "district",
+						"name": "藁城市",
+						"code": "130182",
+						"postal_code": "052160"
+					},
+					{
+						"level": "district",
+						"name": "晋州市",
+						"code": "130183",
+						"postal_code": "052260"
+					},
+					{
+						"level": "district",
+						"name": "新乐市",
+						"code": "130184",
+						"postal_code": "050700"
+					},
+					{
+						"level": "district",
+						"name": "鹿泉市",
+						"code": "130185",
+						"postal_code": "050200"
+					}
+				]
+			},
+			{
+				"level": "city",
+				"name": "唐山市",
+				"code": "130200",
+				"postal_code": "063000",
+				"children": [{
+						"level": "district",
+						"name": "市辖区",
+						"code": "130201",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "路南区",
+						"code": "130202",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "路北区",
+						"code": "130203",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "古冶区",
+						"code": "130204",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "开平区",
+						"code": "130205",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "丰南区",
+						"code": "130207",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "丰润区",
+						"code": "130208",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "滦县",
+						"code": "130223",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "滦南县",
+						"code": "130224",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "乐亭县",
+						"code": "130225",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "迁西县",
+						"code": "130227",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "玉田县",
+						"code": "130229",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "唐海县",
+						"code": "130230",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "遵化市",
+						"code": "130281",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "迁安市",
+						"code": "130283",
+						"postal_code": ""
+					}
+				]
+			}
+		]
+	},
+	{
+		"level": "province",
+		"name": "山西省",
+		"code": "140000",
+		"postal_code": "030000",
+		"children": [{
+			"level": "city",
+			"name": "太原市",
+			"code": "140100",
+			"postal_code": "030000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "140101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "小店区",
+					"code": "140105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "迎泽区",
+					"code": "140106",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "杏花岭区",
+					"code": "140107",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "尖草坪区",
+					"code": "140108",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "万柏林区",
+					"code": "140109",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "晋源区",
+					"code": "140110",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "清徐县",
+					"code": "140121",
+					"postal_code": "030400"
+				},
+				{
+					"level": "district",
+					"name": "阳曲县",
+					"code": "140122",
+					"postal_code": "030100"
+				},
+				{
+					"level": "district",
+					"name": "娄烦县",
+					"code": "140123",
+					"postal_code": "030300"
+				},
+				{
+					"level": "district",
+					"name": "古交市",
+					"code": "140181",
+					"postal_code": "030200"
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "内蒙古自治区",
+		"code": "150000",
+		"postal_code": "010000",
+		"children": [{
+			"level": "city",
+			"name": "呼和浩特市",
+			"code": "150100",
+			"postal_code": "010000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "150101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "新城区",
+					"code": "150102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "回民区",
+					"code": "150103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "玉泉区",
+					"code": "150104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "赛罕区",
+					"code": "150105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "土默特左旗",
+					"code": "150121",
+					"postal_code": "010100"
+				},
+				{
+					"level": "district",
+					"name": "托克托县",
+					"code": "150122",
+					"postal_code": "010200"
+				},
+				{
+					"level": "district",
+					"name": "和林格尔县",
+					"code": "150123",
+					"postal_code": "011500"
+				},
+				{
+					"level": "district",
+					"name": "清水河县",
+					"code": "150124",
+					"postal_code": "011600"
+				},
+				{
+					"level": "district",
+					"name": "武川县",
+					"code": "150125",
+					"postal_code": "011700"
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "辽宁省",
+		"code": "210000",
+		"postal_code": "110000",
+		"children": [{
+			"level": "city",
+			"name": "沈阳市",
+			"code": "210100",
+			"postal_code": "110000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "210101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "和平区",
+					"code": "210102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "沈河区",
+					"code": "210103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "大东区",
+					"code": "210104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "皇姑区",
+					"code": "210105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "铁西区",
+					"code": "210106",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "苏家屯区",
+					"code": "210111",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "东陵区",
+					"code": "210112",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "新城子区",
+					"code": "210113",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "于洪区",
+					"code": "210114",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "辽中县",
+					"code": "210122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "康平县",
+					"code": "210123",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "法库县",
+					"code": "210124",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "新民市",
+					"code": "210181",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "吉林省",
+		"code": "220000",
+		"postal_code": "130000",
+		"children": [{
+			"level": "city",
+			"name": "长春市",
+			"code": "220100",
+			"postal_code": "130000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "220101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "南关区",
+					"code": "220102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "宽城区",
+					"code": "220103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "朝阳区",
+					"code": "220104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "二道区",
+					"code": "220105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "绿园区",
+					"code": "220106",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "双阳区",
+					"code": "220112",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "农安县",
+					"code": "220122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "九台市",
+					"code": "220181",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "榆树市",
+					"code": "220182",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "德惠市",
+					"code": "220183",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "黑龙江省",
+		"code": "230000",
+		"postal_code": "150000",
+		"children": [{
+			"level": "city",
+			"name": "哈尔滨市",
+			"code": "230100",
+			"postal_code": "150000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "230101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "道里区",
+					"code": "230102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "南岗区",
+					"code": "230103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "道外区",
+					"code": "230104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "太平区",
+					"code": "230105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "香坊区",
+					"code": "230106",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "动力区",
+					"code": "230107",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "平房区",
+					"code": "230108",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "呼兰县",
+					"code": "230121",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "依兰县",
+					"code": "230123",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "方正县",
+					"code": "230124",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "宾县",
+					"code": "230125",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "巴彦县",
+					"code": "230126",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "木兰县",
+					"code": "230127",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "通河县",
+					"code": "230128",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "延寿县",
+					"code": "230129",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "阿城市",
+					"code": "230181",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "双城市",
+					"code": "230182",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "尚志市",
+					"code": "230183",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "五常市",
+					"code": "230184",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "上海市",
+		"code": "310000",
+		"postal_code": "200000",
+		"children": [{
+				"level": "city",
+				"name": "市辖区",
+				"code": "310100",
+				"postal_code": "",
+				"children": [{
+						"level": "district",
+						"name": "黄浦区",
+						"code": "310101",
+						"postal_code": "200001"
+					},
+					{
+						"level": "district",
+						"name": "卢湾区",
+						"code": "310103",
+						"postal_code": "200020"
+					},
+					{
+						"level": "district",
+						"name": "徐汇区",
+						"code": "310104",
+						"postal_code": "200030"
+					},
+					{
+						"level": "district",
+						"name": "长宁区",
+						"code": "310105",
+						"postal_code": "200050"
+					},
+					{
+						"level": "district",
+						"name": "静安区",
+						"code": "310106",
+						"postal_code": "200040"
+					},
+					{
+						"level": "district",
+						"name": "普陀区",
+						"code": "310107",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "闸北区",
+						"code": "310108",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "虹口区",
+						"code": "310109",
+						"postal_code": ""
+					},
+					{
+						"level": "district",
+						"name": "杨浦区",
+						"code": "310110",
+						"postal_code": "200082"
+					},
+					{
+						"level": "district",
+						"name": "闵行区",
+						"code": "310112",
+						"postal_code": "201100"
+					},
+					{
+						"level": "district",
+						"name": "宝山区",
+						"code": "310113",
+						"postal_code": "201900"
+					},
+					{
+						"level": "district",
+						"name": "嘉定区",
+						"code": "310114",
+						"postal_code": "201800"
+					},
+					{
+						"level": "district",
+						"name": "浦东新区",
+						"code": "310115",
+						"postal_code": "200120"
+					},
+					{
+						"level": "district",
+						"name": "金山区",
+						"code": "310116",
+						"postal_code": "200540"
+					},
+					{
+						"level": "district",
+						"name": "松江区",
+						"code": "310117",
+						"postal_code": "201600"
+					},
+					{
+						"level": "district",
+						"name": "青浦区",
+						"code": "310118",
+						"postal_code": "201700"
+					},
+					{
+						"level": "district",
+						"name": "南汇区",
+						"code": "310119",
+						"postal_code": "201300"
+					},
+					{
+						"level": "district",
+						"name": "奉贤区",
+						"code": "310120",
+						"postal_code": "201400"
+					}
+				]
+			},
+			{
+				"level": "city",
+				"name": "县",
+				"code": "310200",
+				"postal_code": "",
+				"children": [{
+					"level": "district",
+					"name": "崇明县",
+					"code": "310230",
+					"postal_code": "202150"
+				}]
+			}
+		]
+	},
+	{
+		"level": "province",
+		"name": "江苏省",
+		"code": "320000",
+		"postal_code": "210000",
+		"children": [{
+			"level": "city",
+			"name": "南京市",
+			"code": "320100",
+			"postal_code": "210000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "320101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "玄武区",
+					"code": "320102",
+					"postal_code": "210018"
+				},
+				{
+					"level": "district",
+					"name": "白下区",
+					"code": "320103",
+					"postal_code": "210002"
+				},
+				{
+					"level": "district",
+					"name": "秦淮区",
+					"code": "320104",
+					"postal_code": "210001"
+				},
+				{
+					"level": "district",
+					"name": "建邺区",
+					"code": "320105",
+					"postal_code": "210005"
+				},
+				{
+					"level": "district",
+					"name": "鼓楼区",
+					"code": "320106",
+					"postal_code": "210009"
+				},
+				{
+					"level": "district",
+					"name": "下关区",
+					"code": "320107",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "浦口区",
+					"code": "320111",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "栖霞区",
+					"code": "320113",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "雨花台区",
+					"code": "320114",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "江宁区",
+					"code": "320115",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "六合区",
+					"code": "320116",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "溧水县",
+					"code": "320124",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "高淳县",
+					"code": "320125",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "浙江省",
+		"code": "330000",
+		"postal_code": "310000",
+		"children": [{
+			"level": "city",
+			"name": "杭州市",
+			"code": "330100",
+			"postal_code": "310000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "330101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "上城区",
+					"code": "330102",
+					"postal_code": "310008"
+				},
+				{
+					"level": "district",
+					"name": "下城区",
+					"code": "330103",
+					"postal_code": "310006"
+				},
+				{
+					"level": "district",
+					"name": "江干区",
+					"code": "330104",
+					"postal_code": "310016"
+				},
+				{
+					"level": "district",
+					"name": "拱墅区",
+					"code": "330105",
+					"postal_code": "310011"
+				},
+				{
+					"level": "district",
+					"name": "西湖区",
+					"code": "330106",
+					"postal_code": "310013"
+				},
+				{
+					"level": "district",
+					"name": "滨江区",
+					"code": "330108",
+					"postal_code": "310051"
+				},
+				{
+					"level": "district",
+					"name": "萧山区",
+					"code": "330109",
+					"postal_code": "311201"
+				},
+				{
+					"level": "district",
+					"name": "余杭区",
+					"code": "330110",
+					"postal_code": "311100"
+				},
+				{
+					"level": "district",
+					"name": "桐庐县",
+					"code": "330122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "淳安县",
+					"code": "330127",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "建德市",
+					"code": "330182",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "富阳市",
+					"code": "330183",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "临安市",
+					"code": "330185",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "安徽省",
+		"code": "340000",
+		"postal_code": "230000",
+		"children": [{
+			"level": "city",
+			"name": "合肥市",
+			"code": "340100",
+			"postal_code": "230000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "340101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "瑶海区",
+					"code": "340102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "庐阳区",
+					"code": "340103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "蜀山区",
+					"code": "340104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "包河区",
+					"code": "340111",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "长丰县",
+					"code": "340121",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "肥东县",
+					"code": "340122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "肥西县",
+					"code": "340123",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "福建省",
+		"code": "350000",
+		"postal_code": "350000",
+		"children": [{
+			"level": "city",
+			"name": "福州市",
+			"code": "350100",
+			"postal_code": "350000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "350101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "鼓楼区",
+					"code": "350102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "台江区",
+					"code": "350103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "仓山区",
+					"code": "350104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "马尾区",
+					"code": "350105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "晋安区",
+					"code": "350111",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "闽侯县",
+					"code": "350121",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "连江县",
+					"code": "350122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "罗源县",
+					"code": "350123",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "闽清县",
+					"code": "350124",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "永泰县",
+					"code": "350125",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "平潭县",
+					"code": "350128",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "福清市",
+					"code": "350181",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "长乐市",
+					"code": "350182",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "江西省",
+		"code": "360000",
+		"postal_code": "330000",
+		"children": [{
+			"level": "city",
+			"name": "南昌市",
+			"code": "360100",
+			"postal_code": "330000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "360101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "东湖区",
+					"code": "360102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "西湖区",
+					"code": "360103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "青云谱区",
+					"code": "360104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "湾里区",
+					"code": "360105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "青山湖区",
+					"code": "360111",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "南昌县",
+					"code": "360121",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "新建县",
+					"code": "360122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "安义县",
+					"code": "360123",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "进贤县",
+					"code": "360124",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "山东省",
+		"code": "370000",
+		"postal_code": "250000",
+		"children": [{
+			"level": "city",
+			"name": "济南市",
+			"code": "370100",
+			"postal_code": "250000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "370101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "历下区",
+					"code": "370102",
+					"postal_code": "250014"
+				},
+				{
+					"level": "district",
+					"name": "市中区",
+					"code": "370103",
+					"postal_code": "250001"
+				},
+				{
+					"level": "district",
+					"name": "槐荫区",
+					"code": "370104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "天桥区",
+					"code": "370105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "历城区",
+					"code": "370112",
+					"postal_code": "250100"
+				},
+				{
+					"level": "district",
+					"name": "长清区",
+					"code": "370113",
+					"postal_code": "250300"
+				},
+				{
+					"level": "district",
+					"name": "平阴县",
+					"code": "370124",
+					"postal_code": "250400"
+				},
+				{
+					"level": "district",
+					"name": "济阳县",
+					"code": "370125",
+					"postal_code": "251400"
+				},
+				{
+					"level": "district",
+					"name": "商河县",
+					"code": "370126",
+					"postal_code": "251600"
+				},
+				{
+					"level": "district",
+					"name": "章丘市",
+					"code": "370181",
+					"postal_code": "250200"
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "河南省",
+		"code": "410000",
+		"postal_code": "450000",
+		"children": [{
+			"level": "city",
+			"name": "郑州市",
+			"code": "410100",
+			"postal_code": "450000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "410101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "中原区",
+					"code": "410102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "二七区",
+					"code": "410103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "管城回族区",
+					"code": "410104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "金水区",
+					"code": "410105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "上街区",
+					"code": "410106",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "邙山区",
+					"code": "410108",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "中牟县",
+					"code": "410122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "巩义市",
+					"code": "410181",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "荥阳市",
+					"code": "410182",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "新密市",
+					"code": "410183",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "新郑市",
+					"code": "410184",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "登封市",
+					"code": "410185",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "湖北省",
+		"code": "420000",
+		"postal_code": "430000",
+		"children": [{
+			"level": "city",
+			"name": "武汉市",
+			"code": "420100",
+			"postal_code": "430000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "420101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "江岸区",
+					"code": "420102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "江汉区",
+					"code": "420103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "乔口区",
+					"code": "420104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "汉阳区",
+					"code": "420105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "武昌区",
+					"code": "420106",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "青山区",
+					"code": "420107",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "洪山区",
+					"code": "420111",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "东西湖区",
+					"code": "420112",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "汉南区",
+					"code": "420113",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "蔡甸区",
+					"code": "420114",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "江夏区",
+					"code": "420115",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "黄陂区",
+					"code": "420116",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "新洲区",
+					"code": "420117",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "湖南省",
+		"code": "430000",
+		"postal_code": "410000",
+		"children": [{
+			"level": "city",
+			"name": "长沙市",
+			"code": "430100",
+			"postal_code": "410000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "430101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "芙蓉区",
+					"code": "430102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "天心区",
+					"code": "430103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "岳麓区",
+					"code": "430104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "开福区",
+					"code": "430105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "雨花区",
+					"code": "430111",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "长沙县",
+					"code": "430121",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "望城县",
+					"code": "430122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "宁乡县",
+					"code": "430124",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "浏阳市",
+					"code": "430181",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "广东省",
+		"code": "440000",
+		"postal_code": "510000",
+		"children": [{
+			"level": "city",
+			"name": "广州市",
+			"code": "440100",
+			"postal_code": "510000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "440101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "东山区",
+					"code": "440102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "荔湾区",
+					"code": "440103",
+					"postal_code": "510360"
+				},
+				{
+					"level": "district",
+					"name": "越秀区",
+					"code": "440104",
+					"postal_code": "510030"
+				},
+				{
+					"level": "district",
+					"name": "海珠区",
+					"code": "440105",
+					"postal_code": "510220"
+				},
+				{
+					"level": "district",
+					"name": "天河区",
+					"code": "440106",
+					"postal_code": "510630"
+				},
+				{
+					"level": "district",
+					"name": "芳村区",
+					"code": "440107",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "白云区",
+					"code": "440111",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "黄埔区",
+					"code": "440112",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "番禺区",
+					"code": "440113",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "花都区",
+					"code": "440114",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "增城市",
+					"code": "440183",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "从化市",
+					"code": "440184",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "广西壮族自治区",
+		"code": "450000",
+		"postal_code": "530000",
+		"children": [{
+			"level": "city",
+			"name": "南宁市",
+			"code": "450100",
+			"postal_code": "530000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "450101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "兴宁区",
+					"code": "450102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "新城区",
+					"code": "450103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "城北区",
+					"code": "450104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "江南区",
+					"code": "450105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "永新区",
+					"code": "450106",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "邕宁县",
+					"code": "450121",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "武鸣县",
+					"code": "450122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "隆安县",
+					"code": "450123",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "马山县",
+					"code": "450124",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "上林县",
+					"code": "450125",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "宾阳县",
+					"code": "450126",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "横县",
+					"code": "450127",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "海南省",
+		"code": "460000",
+		"postal_code": "570000",
+		"children": [{
+			"level": "city",
+			"name": "海口市",
+			"code": "460100",
+			"postal_code": "570000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "460101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "秀英区",
+					"code": "460105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "龙华区",
+					"code": "460106",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "琼山区",
+					"code": "460107",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "美兰区",
+					"code": "460108",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "重庆市",
+		"code": "500000",
+		"postal_code": "400000",
+		"children": [{
+			"level": "city",
+			"name": "市辖区",
+			"code": "500100",
+			"postal_code": "",
+			"children": [{
+					"level": "district",
+					"name": "万州区",
+					"code": "500101",
+					"postal_code": "404100"
+				},
+				{
+					"level": "district",
+					"name": "涪陵区",
+					"code": "500102",
+					"postal_code": "408000"
+				},
+				{
+					"level": "district",
+					"name": "渝中区",
+					"code": "500103",
+					"postal_code": "400013"
+				},
+				{
+					"level": "district",
+					"name": "大渡口区",
+					"code": "500104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "江北区",
+					"code": "500105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "沙坪坝区",
+					"code": "500106",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "九龙坡区",
+					"code": "500107",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "南岸区",
+					"code": "500108",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "北碚区",
+					"code": "500109",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "万盛区",
+					"code": "500110",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "双桥区",
+					"code": "500111",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "渝北区",
+					"code": "500112",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "巴南区",
+					"code": "500113",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "黔江区",
+					"code": "500114",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "长寿区",
+					"code": "500115",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "四川省",
+		"code": "510000",
+		"postal_code": "610000",
+		"children": [{
+			"level": "city",
+			"name": "成都市",
+			"code": "510100",
+			"postal_code": "610000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "510101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "锦江区",
+					"code": "510104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "青羊区",
+					"code": "510105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "金牛区",
+					"code": "510106",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "武侯区",
+					"code": "510107",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "成华区",
+					"code": "510108",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "龙泉驿区",
+					"code": "510112",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "青白江区",
+					"code": "510113",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "新都区",
+					"code": "510114",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "金堂县",
+					"code": "510121",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "双流县",
+					"code": "510122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "温江县",
+					"code": "510123",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "郫县",
+					"code": "510124",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "大邑县",
+					"code": "510129",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "蒲江县",
+					"code": "510131",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "新津县",
+					"code": "510132",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "都江堰市",
+					"code": "510181",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "彭州市",
+					"code": "510182",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "邛崃市",
+					"code": "510183",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "崇州市",
+					"code": "510184",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "贵州省",
+		"code": "520000",
+		"postal_code": "550000",
+		"children": [{
+			"level": "city",
+			"name": "贵阳市",
+			"code": "520100",
+			"postal_code": "550000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "520101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "南明区",
+					"code": "520102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "云岩区",
+					"code": "520103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "花溪区",
+					"code": "520111",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "乌当区",
+					"code": "520112",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "白云区",
+					"code": "520113",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "小河区",
+					"code": "520114",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "开阳县",
+					"code": "520121",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "息烽县",
+					"code": "520122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "修文县",
+					"code": "520123",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "清镇市",
+					"code": "520181",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "云南省",
+		"code": "530000",
+		"postal_code": "650000",
+		"children": [{
+			"level": "city",
+			"name": "昆明市",
+			"code": "530100",
+			"postal_code": "650000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "530101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "五华区",
+					"code": "530102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "盘龙区",
+					"code": "530103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "官渡区",
+					"code": "530111",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "西山区",
+					"code": "530112",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "东川区",
+					"code": "530113",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "呈贡县",
+					"code": "530121",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "晋宁县",
+					"code": "530122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "富民县",
+					"code": "530124",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "宜良县",
+					"code": "530125",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "石林彝族自治县",
+					"code": "530126",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "嵩明县",
+					"code": "530127",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "禄劝彝族苗族自治县",
+					"code": "530128",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "寻甸回族彝族自治县",
+					"code": "530129",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "安宁市",
+					"code": "530181",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "西藏自治区",
+		"code": "540000",
+		"postal_code": "850000",
+		"children": [{
+			"level": "city",
+			"name": "拉萨市",
+			"code": "540100",
+			"postal_code": "850000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "540101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "城关区",
+					"code": "540102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "林周县",
+					"code": "540121",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "当雄县",
+					"code": "540122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "尼木县",
+					"code": "540123",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "曲水县",
+					"code": "540124",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "堆龙德庆县",
+					"code": "540125",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "达孜县",
+					"code": "540126",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "墨竹工卡县",
+					"code": "540127",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "陕西省",
+		"code": "610000",
+		"postal_code": "710000",
+		"children": [{
+			"level": "city",
+			"name": "西安市",
+			"code": "610100",
+			"postal_code": "710000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "610101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "新城区",
+					"code": "610102",
+					"postal_code": "710004"
+				},
+				{
+					"level": "district",
+					"name": "碑林区",
+					"code": "610103",
+					"postal_code": "710001"
+				},
+				{
+					"level": "district",
+					"name": "莲湖区",
+					"code": "610104",
+					"postal_code": "710003"
+				},
+				{
+					"level": "district",
+					"name": "灞桥区",
+					"code": "610111",
+					"postal_code": "710038"
+				},
+				{
+					"level": "district",
+					"name": "未央区",
+					"code": "610112",
+					"postal_code": "710014"
+				},
+				{
+					"level": "district",
+					"name": "雁塔区",
+					"code": "610113",
+					"postal_code": "710061"
+				},
+				{
+					"level": "district",
+					"name": "阎良区",
+					"code": "610114",
+					"postal_code": "710087"
+				},
+				{
+					"level": "district",
+					"name": "临潼区",
+					"code": "610115",
+					"postal_code": "710600"
+				},
+				{
+					"level": "district",
+					"name": "长安区",
+					"code": "610116",
+					"postal_code": "710100"
+				},
+				{
+					"level": "district",
+					"name": "蓝田县",
+					"code": "610122",
+					"postal_code": "710500"
+				},
+				{
+					"level": "district",
+					"name": "周至县",
+					"code": "610124",
+					"postal_code": "710400"
+				},
+				{
+					"level": "district",
+					"name": "户县",
+					"code": "610125",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "高陵县",
+					"code": "610126",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "甘肃省",
+		"code": "620000",
+		"postal_code": "730000",
+		"children": [{
+			"level": "city",
+			"name": "兰州市",
+			"code": "620100",
+			"postal_code": "730000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "620101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "城关区",
+					"code": "620102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "七里河区",
+					"code": "620103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "西固区",
+					"code": "620104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "安宁区",
+					"code": "620105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "红古区",
+					"code": "620111",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "永登县",
+					"code": "620121",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "皋兰县",
+					"code": "620122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "榆中县",
+					"code": "620123",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "青海省",
+		"code": "630000",
+		"postal_code": "810000",
+		"children": [{
+			"level": "city",
+			"name": "西宁市",
+			"code": "630100",
+			"postal_code": "810000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "630101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "城东区",
+					"code": "630102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "城中区",
+					"code": "630103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "城西区",
+					"code": "630104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "城北区",
+					"code": "630105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "大通回族土族自治县",
+					"code": "630121",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "湟中县",
+					"code": "630122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "湟源县",
+					"code": "630123",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "宁夏回族自治区",
+		"code": "640000",
+		"postal_code": "750000",
+		"children": [{
+			"level": "city",
+			"name": "银川市",
+			"code": "640100",
+			"postal_code": "750000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "640101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "兴庆区",
+					"code": "640104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "西夏区",
+					"code": "640105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "金凤区",
+					"code": "640106",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "永宁县",
+					"code": "640121",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "贺兰县",
+					"code": "640122",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "灵武市",
+					"code": "640181",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "新疆维吾尔自治区",
+		"code": "650000",
+		"postal_code": "830000",
+		"children": [{
+			"level": "city",
+			"name": "乌鲁木齐市",
+			"code": "650100",
+			"postal_code": "830000",
+			"children": [{
+					"level": "district",
+					"name": "市辖区",
+					"code": "650101",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "天山区",
+					"code": "650102",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "沙依巴克区",
+					"code": "650103",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "新市区",
+					"code": "650104",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "水磨沟区",
+					"code": "650105",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "头屯河区",
+					"code": "650106",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "达坂城区",
+					"code": "650107",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "东山区",
+					"code": "650108",
+					"postal_code": ""
+				},
+				{
+					"level": "district",
+					"name": "乌鲁木齐县",
+					"code": "650121",
+					"postal_code": ""
+				}
+			]
+		}]
+	},
+	{
+		"level": "province",
+		"name": "台湾省",
+		"code": "710000",
+		"postal_code": "",
+		"children": []
+	},
+	{
+		"level": "province",
+		"name": "香港特别行政区",
+		"code": "810000",
+		"postal_code": "",
+		"children": []
+	},
+	{
+		"level": "province",
+		"name": "澳门特别行政区",
+		"code": "820000",
+		"postal_code": "",
+		"children": []
+	}
+]
