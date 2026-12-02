@@ -39,6 +39,12 @@ services:
             - "8080:8080"
         environment:
             - PORT=8080
+        healthcheck:
+            test: [ "CMD", "curl", "-f", "http://127.0.0.1:8080/health" ]
+            interval: 10s
+            timeout: 5s
+            retries: 3
+            start_period: 30s
 ```
 
 启动服务：
